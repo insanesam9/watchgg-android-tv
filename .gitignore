@@ -1,0 +1,10 @@
+*.keystore
+*.jks
+*.p12
+*.pfx
+local.properties
+.gradle/
+build/
+target/
+out/
+notes.md
